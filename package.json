@@ -1,0 +1,14 @@
+{
+  "name": "typescript-calculo-edad",
+  "version": "1.0.0",
+  "description": "Aplicación de consola en TypeScript para calcular la edad a partir de una fecha de nacimiento.",
+  "main": "app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node app.js",
+    "start:example": "node app.js 2000-05-20"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
